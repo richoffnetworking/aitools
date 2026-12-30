@@ -205,6 +205,9 @@ footer{padding:32px 0;color:var(--muted);font-size:13px;text-align:center}
    A card with an empty url shows "Link Coming Soon".
    Put your own tutorial video link in guide. */
 const PICKS = [
+  {name:"Roll", use:"Create", site:"amplifymyaudience.online", logo:"roll.jpg", url:"https://www.amplifymyaudience.online/checkout/roll-access?via=daedreams", guide:"",
+   job:"Turn your camera roll into Reels and Shorts",
+   about:"You pick a template, plug in your content from your camera roll, and post. No guessing what to create!"},
   {name:"Higgsfield", use:"Create", site:"higgsfield.ai", url:"https://higgsfield.ai?fpr=dae-9b4e70", guide:"",
    job:"Turn an idea into AI video scenes",
    about:"Bring the story and the vibe. Watch every scene back so your characters still look like themselves."},
@@ -281,7 +284,7 @@ function drawPicks(){
   for (const p of PICKS) {
     const c = el("div","card");
     const logo = el("img","toollogo");
-    logo.src = "https://www.google.com/s2/favicons?sz=128&domain=" + p.site; logo.alt = p.name + " logo";
+    logo.src = p.logo || "https://www.google.com/s2/favicons?sz=128&domain=" + p.site; if (p.logo) logo.style.padding = "0"; logo.alt = p.name + " logo";
     logo.onerror = () => logo.remove();
     c.className = "card pick";
     const job = el("p"); job.append(el("strong",null,"Job: "), p.job);

@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Glow-Up 2027 | Daedreams</title>
+<style>
+:root{--pink:#ff2e88;--gold:#d4af37;--black:#0d0a0c;--card:#191316;--line:#3a2b32;--text:#fff6fa;--muted:#c3adb8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(13,10,12,.94);z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:.14em;color:var(--gold)}
+nav{display:flex;gap:14px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--pink)}
+.hero{text-align:center;padding:72px 0 56px;background:radial-gradient(ellipse at top,rgba(255,46,136,.28),transparent 65%)}
+h1{font-size:clamp(40px,8vw,76px);line-height:1.02;margin:12px 0;font-weight:900;letter-spacing:-.02em}
+h1 span{color:var(--pink)}
+h2{font-size:clamp(28px,5vw,40px);line-height:1.1;margin:6px 0 10px}
+h3{margin:0 0 8px}
+.eyebrow{color:var(--gold);font-weight:700;letter-spacing:.16em;font-size:13px;text-transform:uppercase}
+.lead{color:var(--muted);max-width:600px;margin:0 auto 24px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+section.hero{border-top:0}
+.btn{display:inline-block;background:var(--pink);color:var(--black);border:2px solid var(--pink);border-radius:999px;padding:11px 22px;font:700 15px system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.btn.alt{background:transparent;color:var(--gold);border-color:var(--gold)}
+.btn.off{background:transparent;color:var(--muted);border:2px dashed var(--line);cursor:default}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.hero .row{justify-content:center}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat small{display:block;color:var(--muted);font-size:14px}.stat b{display:block;font-size:34px;color:var(--c)}
+.stat{border:2px solid var(--c)}.spend{--c:#ff5a5f}.month,.year{--c:#5ee6a0}
+.muted{color:var(--muted)}
+label{display:block;font-size:13px;color:var(--muted)}
+input,select{width:100%;margin-top:4px;background:var(--black);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px;font:15px system-ui,sans-serif}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+form{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));align-items:end;margin:18px 0}
+.lane h3{color:var(--gold)}
+.tool{background:var(--black);border:1px solid var(--line);border-left:4px solid var(--pink);border-radius:10px;padding:10px;margin-top:10px;overflow-wrap:anywhere}
+.tool select{padding:6px}
+.x{background:none;border:0;color:var(--muted);cursor:pointer;text-decoration:underline;padding:6px 0 0}
+.tag{font-size:12px;color:var(--pink);font-weight:700;text-transform:uppercase;letter-spacing:.1em}
+.check{display:flex;gap:10px;align-items:flex-start;color:var(--text);font-size:15px;margin:10px 0}
+.check input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--pink);flex:none}
+.toollogo{width:52px;height:52px;border-radius:12px;background:#fff;padding:6px;display:block;margin-bottom:12px}
+.pick{display:flex;flex-direction:column;align-items:flex-start}
+.pick p{margin:0 0 12px}
+.pick .btn{margin-top:auto;text-align:center}
+.filters{margin:0 0 16px}.filters .btn{padding:7px 16px}.filters .btn[aria-pressed=true]{background:var(--gold);color:var(--black)}
+.pick[hidden]{display:none}.guide{display:block;margin:10px 0;color:var(--gold);font-size:14px}
+.card label{margin-bottom:10px}pre{white-space:pre-wrap;overflow-wrap:anywhere}#printout{display:none}
+@media print{body>header,main,footer{display:none}body{background:#fff;color:#000}#printout{display:block}}
+.join{text-align:center;background:linear-gradient(135deg,rgba(255,46,136,.2),rgba(212,175,55,.18));border:1px solid var(--gold);border-radius:22px;padding:36px 20px}
+footer{padding:32px 0;color:var(--muted);font-size:13px;text-align:center}
+.stage{position:relative;max-width:700px;height:460px;margin:28px auto 0;overflow:hidden}
+.orbit{position:absolute;left:50%;top:45%;border:1px solid rgba(212,175,55,.4);border-radius:50%;transform:translate(-50%,-50%)}
+.o1{width:640px;height:270px;border-style:dashed;border-color:var(--line)}.o2{width:380px;height:440px}
+.photo{position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);width:250px;height:320px;border-radius:130px 130px 24px 24px;border:3px solid var(--pink);background:var(--card);overflow:hidden;display:grid;place-items:center;color:var(--muted)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.float{position:absolute;display:flex;gap:12px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
+.float b{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;font-size:20px;background:#000}
+.float strong{display:block;letter-spacing:.08em}.float small{color:var(--muted)}
+.yes{color:#5ee6a0}.no{color:#ff5a5f}.maybe{color:var(--gold)}
+.f1{left:0;top:60px}.f2{right:0;top:80px}.f3{right:10px;top:260px}
+.says{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);width:min(440px,94%);background:var(--black);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
+.says span{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:13px;margin-right:8px}
+.steps{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px;margin-top:20px}
+.steps nav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.steps nav a{display:block;padding:10px 2px;border:1px solid transparent;border-radius:12px;color:var(--text);font-weight:700;font-size:14px}
+.steps i{display:block;font-style:normal;font-size:20px;color:var(--muted)}
+.steps a.on{border-color:var(--pink);background:rgba(255,46,136,.16)}.steps a.on i{color:var(--gold)}
+.bar{height:8px;background:var(--line);border-radius:8px;margin:12px 0 6px;overflow:hidden}#fill{height:100%;width:20%;background:var(--gold)}
+.steps>small{display:block;text-align:left;color:var(--muted)}
+@media(max-width:600px){.stage{height:520px}.photo{width:200px;height:260px;top:44%}.f1{top:0}.f2{top:0}.f3{top:auto;bottom:100px;right:0}.float{padding:8px 10px;gap:8px}.steps nav a{font-size:12px}}
+/* Hero animation */
+@keyframes bob{50%{translate:0 -14px}}
+@keyframes sway{from{transform:translate(-50%,-50%) rotate(-9deg)}to{transform:translate(-50%,-50%) rotate(9deg)}}
+@keyframes glow{50%{box-shadow:0 0 42px rgba(255,46,136,.55)}}
+.photo{animation:bob 6s ease-in-out infinite,glow 4s ease-in-out infinite}
+.float{animation:bob 4s ease-in-out infinite}.f2{animation-delay:-1.3s}.f3{animation-delay:-2.6s}
+.o1{animation:sway 9s ease-in-out infinite alternate}.o2{animation:sway 12s ease-in-out infinite alternate-reverse}
+@media(prefers-reduced-motion:reduce){.photo,.float,.orbit{animation:none}html{scroll-behavior:auto}}
+/* Step tabs */
+.steps{position:sticky;top:var(--head,50px);z-index:4;margin:0 0 8px}
+#audit,#picks,#jobs,#skill,#plan{min-height:calc(100vh - 220px);border-top:0;padding-top:20px}
+@media(max-width:600px){.steps{padding:8px}.steps nav a{padding:6px 0}.steps i{font-size:15px}.steps>small{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo">DAEDREAMS</div>
+  <nav><a href="#audit">Check</a><a href="#picks">Picks</a><a href="#jobs">Jobs</a><a href="#plan">January</a><a href="#lions">Community</a></nav>
+</div></header>
+
+<main class="wrap">
+<section class="hero">
+  <div class="eyebrow">The 2027 AI Glow-Up</div>
+  <h1>New Year.<br><span>Clean Stack.</span></h1>
+  <p class="lead">Y'ALL, if an app is taking your money and giving you nothing, it's time to have a talk. Check your tools, give the good ones a job, and start January with a plan.</p>
+  <div class="row"><a class="btn" href="#audit">Check My Tools</a><button class="btn alt" id="sample">Show Me An Example</button></div>
+  <p class="muted">Free to use. What you type stays in this browser.</p>
+  <div class="stage">
+    <div class="orbit o1"></div><div class="orbit o2"></div>
+    <div class="photo"><span>Your Photo Here</span><img src="dae.jpg" alt="Dae" onerror="this.remove()"></div>
+    <div class="float f1"><b class="yes">✓</b><div><strong>Stay</strong><small>It finishes work</small></div></div>
+    <div class="float f2"><b class="no">✕</b><div><strong>Go</strong><small>Doing double duty</small></div></div>
+    <div class="float f3"><b class="maybe">↻</b><div><strong>Prove It</strong><small>Give it a real task</small></div></div>
+    <div class="says"><span>Dae Says</span> “If It Ain't Helping You Post, It Can't Keep Your Coins.”</div>
+  </div>
+</section>
+
+<div id="stepsTop"></div>
+  <div class="steps">
+    <nav aria-label="Steps"><a href="#audit"><i>01</i>Audit</a><a href="#picks"><i>02</i>Explore</a><a href="#jobs"><i>03</i>Assign</a><a href="#skill"><i>04</i>Train</a><a href="#plan"><i>05</i>Ship</a></nav>
+    <div class="bar"><div id="fill"></div></div><small id="stepText">Step 1 of 5</small>
+  </div>
+
+<section id="audit">
+  <div class="eyebrow">Step 1</div>
+  <h2>Who's Earning Their Coins?</h2>
+  <p class="muted">Add each tool, what you pay monthly, and the last thing it actually helped you finish. Then choose stay, go or prove it. On a computer you can drag cards between columns.</p>
+  <div class="grid">
+    <div class="card stat spend"><small>Monthly Tool Spend</small><b id="total">$0.00</b></div>
+    <div class="card stat month"><small>Possible Monthly Savings</small><b id="saved">$0.00</b></div>
+    <div class="card stat year"><small>Possible Yearly Savings</small><b id="annual">$0.00</b></div>
+  </div>
+  <form id="add">
+    <label>Tool name<input name="name" required maxlength="40"></label>
+    <label>Cost per month ($)<input name="cost" type="number" min="0" step="0.01" value="0"></label>
+    <label>Its job<input name="job" maxlength="80"></label>
+    <label>Last real result<input name="result" maxlength="80"></label>
+    <label>Verdict<select name="lane"><option value="stay">Stay</option><option value="go">Go</option><option value="prove">Prove it</option></select></label>
+    <button class="btn">Add Tool</button>
+  </form>
+  <div class="grid" id="lanes"></div>
+  <p class="muted">Before you cancel anything, save your files and check your renewal date.</p>
+</section>
+
+<section id="picks">
+  <div class="eyebrow">Step 2</div>
+  <h2>The Tool Lineup</h2>
+  <p class="muted">Some links below are affiliate links, marked "Affiliate Link". I may earn a commission if you buy through them, at no extra cost to you.</p>
+  <div class="grid" id="pickGrid"></div>
+</section>
+
+<section id="jobs">
+  <div class="eyebrow">Step 3</div>
+  <h2>Give Every Tool A Job</h2>
+  <p class="muted">List the jobs you need done and pick who owns each one.</p>
+  <div class="grid" id="jobGrid"></div>
+</section>
+
+<section id="skill">
+  <div class="eyebrow">Step 4</div>
+  <h2>Practice One Skill</h2>
+  <p class="muted">Pick one repeat task and teach your tool how you like it done.</p>
+  <div class="grid">
+    <label>Skill name<input data-save="skillName" placeholder="Example: My Caption Voice"></label>
+    <label>The task<input data-save="task" placeholder="Example: captions for my Reels"></label>
+    <label>What a good result looks like<input data-save="good" placeholder="Example: sounds like me, ends with a question"></label>
+    <label>Where I'll save the instructions<input data-save="where" placeholder="Example: a note on my phone"></label>
+    <label>What it needs from you<input data-save="needs" placeholder="Example: my topic and 3 past captions"></label>
+    <label>The steps<input data-save="steps" placeholder="Example: hook, story, question"></label>
+    <label>What to keep or avoid<input data-save="rules" placeholder="Example: keep my slang, no long intros"></label>
+    <label>When it must ask you<input data-save="ask" placeholder="Example: before posting anything"></label>
+  </div>
+  <h3>Your Reusable Prompt</h3>
+  <pre class="card" id="prompt"></pre>
+  <p class="row"><button class="btn" id="copySkill">Copy Skill Prompt</button><button class="btn alt" id="saveSkill">Download Skill</button></p>
+</section>
+
+<section id="plan">
+  <div class="eyebrow">Step 5</div>
+  <h2>Your January Game Plan</h2>
+  <div class="grid">
+    <label>One thing I will finish by the first week of January<input data-save="win"></label>
+    <label>The proof I will have<input data-save="proof"></label>
+    <label>Finish by<input type="date" data-save="by"></label>
+    <label>Time I can really protect<input data-save="time" placeholder="Example: 2 hours on Sundays"></label>
+  </div>
+  <br>
+  <div class="grid" id="weeks"></div>
+  <p class="row"><button class="btn" id="export">Download My Plan</button><button class="btn alt" id="copyPlan">Copy Plan</button><button class="btn alt" id="print">Print Or Save PDF</button><button class="btn alt" id="reset">Start Over</button></p>
+</section>
+
+<section id="lions">
+  <div class="join">
+    <div class="eyebrow">Don't glow up alone</div>
+    <h2>Rich Off Networking</h2>
+    <p class="lead">Bring your plan and come build with us.</p>
+    <a class="btn" href="https://richoffnetworking.com" target="_blank" rel="noopener">Come Join Us</a>
+  </div>
+</section>
+</main>
+<pre id="printout"></pre>
+<footer>© 2027 Daedreams · <a style="color:var(--gold)" href="https://richoffnetworking.com" target="_blank" rel="noopener">richoffnetworking.com</a></footer>
+
+<script>
+/* ===== ADD YOUR AFFILIATE LINKS HERE =====
+   Paste your link into url (starting with https://).
+   A card with an empty url shows "Link Coming Soon".
+   Put your own tutorial video link in guide. */
+const PICKS = [
+  {name:"Higgsfield", use:"Create", site:"higgsfield.ai", url:"", guide:"",
+   job:"Turn an idea into AI video scenes",
+   about:"Bring the story and the vibe. Watch every scene back so your characters still look like themselves."},
+  {name:"HeyGen", use:"Create", site:"heygen.com", url:"", guide:"",
+   job:"Make videos with your own AI avatar",
+   about:"For the days you're not camera ready. Only use a face and voice you have permission to use, and listen before you post."},
+  {name:"Opus Clip", use:"Create", site:"opus.pro", url:"", guide:"",
+   job:"Cut long videos into short clips",
+   about:"Let it pull the first round, then you pick the ones that make sense on their own."},
+  {name:"ChatGPT / Codex", use:"Build", site:"chatgpt.com", url:"", guide:"",
+   job:"Draft content and build simple web projects",
+   about:"Great for captions, outlines and page ideas. Click through what it builds before you call it done."},
+  {name:"Claude / Claude Code", use:"Build", site:"claude.ai", url:"", guide:"",
+   job:"Write, plan and build your own mini tools",
+   about:"Tell it who it's for and what finished looks like. Then test it like your audience would."},
+  {name:"ChatGPT Dots", use:"Delegate", site:"chatgpt.com", url:"", guide:"",
+   job:"Carry a task through several steps",
+   about:"Say what's allowed and what needs your yes. Check the work before anything goes out."},
+  {name:"Muse", use:"Delegate", site:"muse.ai", url:"", guide:"",
+   job:"Help with everyday personal to-dos",
+   about:"Share only what the task needs, and double-check the details it gives you."},
+  {name:"Claude Duet", use:"Delegate", site:"claude.ai", url:"", guide:"",
+   job:"Help with research, drafts and admin",
+   about:"You stay the boss on money and messages. Approve those yourself."},
+  {name:"Notion", use:"Remember", site:"notion.com", url:"", guide:"",
+   job:"Keep your ideas, notes and instructions in one place",
+   about:"Give it a home for your hooks and plans so you're not digging through screenshots."}
+];
+
+const WEEKS = [
+  ["Week 1: Clean House","Finish the tool check","Cancel or pause what's going"],
+  ["Week 2: Assign","Give every job one tool","Write down your one skill"],
+  ["Week 3: Practice","Use the skill 3 times","Fix what didn't sound like you"],
+  ["Week 4: Ship","Publish one finished piece","Note what saved you time"]
+];
+const LANES = {stay:"Stay",go:"Go",prove:"Prove it"};
+const KEY = "daedreams-glowup-2027";
+const blank = () => ({tools:[],text:{},done:{}});
+let S = blank();
+try { S = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {}); } catch(e) {}
+
+const $ = s => document.querySelector(s);
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+const money = n => "$" + n.toFixed(2);
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
+
+function drawTools(){
+  const box = $("#lanes"); box.textContent = "";
+  for (const [id, title] of Object.entries(LANES)) {
+    const list = S.tools.filter(t => t.lane === id);
+    const col = el("div","card lane"); col.append(el("h3",null,title + " (" + list.length + ")"));
+    if (!list.length) col.append(el("p","muted","Nothing here yet."));
+    for (const t of list) {
+      const c = el("div","tool");
+      c.append(el("strong",null,t.name + " · " + money(t.cost)));
+      if (t.job) c.append(el("div","muted","Job: " + t.job));
+      c.append(el("div","muted","Result: " + (t.result || "none yet")));
+      const sel = el("select"); sel.setAttribute("aria-label","Verdict for " + t.name);
+      for (const [v, l] of Object.entries(LANES)) sel.add(new Option(l, v, false, v === t.lane));
+      sel.onchange = () => { t.lane = sel.value; save(); drawTools(); };
+      const x = el("button","x","Remove");
+      x.onclick = () => { S.tools.splice(S.tools.indexOf(t),1); save(); drawTools(); };
+      c.append(sel, x); col.append(c);
+    }
+    box.append(col);
+  }
+  const sum = a => a.reduce((n,t) => n + t.cost, 0);
+  $("#total").textContent = money(sum(S.tools));
+  $("#annual").textContent = money(sum(S.tools.filter(t => t.lane === "go")) * 12);
+  $("#saved").textContent = money(sum(S.tools.filter(t => t.lane === "go")));
+}
+
+function drawPicks(){
+  for (const p of PICKS) {
+    const c = el("div","card");
+    const logo = el("img","toollogo");
+    logo.src = "https://www.google.com/s2/favicons?sz=128&domain=" + p.site; logo.alt = p.name + " logo";
+    logo.onerror = () => logo.remove();
+    c.className = "card pick";
+    const job = el("p"); job.append(el("strong",null,"Job: "), p.job);
+    c.append(logo, el("div","tag",p.use), el("h3",null,p.name), job, el("p","muted",p.about));
+    let a;
+    if (/^https:\/\//i.test(p.url)) { a = el("a","btn","Get " + p.name + " (Affiliate Link)"); a.href = p.url; a.target = "_blank"; a.rel = "sponsored noopener"; }
+    else a = el("span","btn off","Get " + p.name + " · Link Coming Soon");
+    c.append(a); $("#pickGrid").append(c);
+  }
+}
+
+function drawForms(){
+  WEEKS.forEach(([title, ...items], w) => {
+    const c = el("div","card"); c.append(el("h3",null,title));
+    items.forEach((text, n) => {
+      const l = el("label","check"), box = el("input"), id = w + "-" + n;
+      box.type = "checkbox"; box.checked = !!S.done[id];
+      box.onchange = () => { S.done[id] = box.checked; save(); };
+      l.append(box, el("span",null,text)); c.append(l);
+    });
+    $("#weeks").append(c);
+  });
+  document.querySelectorAll("[data-save]").forEach(i => {
+    i.value = S.text[i.dataset.save] || "";
+    i.oninput = () => { S.text[i.dataset.save] = i.value; save(); };
+  });
+}
+
+$("#add").onsubmit = e => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(e.target));
+  if (!f.name.trim()) return;
+  S.tools.push({name:f.name.trim(), cost:Math.max(0, parseFloat(f.cost) || 0), job:f.job.trim(), result:f.result.trim(), lane:f.lane});
+  save(); drawTools(); e.target.reset();
+};
+
+$("#sample").onclick = () => {
+  if (S.tools.length && !confirm("Replace your tool list with the example?")) return;
+  S.tools = [
+    {name:"Example chat tool",cost:20,job:"Caption drafts",result:"A week of captions",lane:"stay"},
+    {name:"Example second chat tool",cost:20,job:"Caption drafts",result:"",lane:"go"},
+    {name:"Example design tool",cost:13,job:"Thumbnails",result:"",lane:"prove"}
+  ];
+  save(); drawTools(); $("#audit").scrollIntoView();
+};
+
+
+$("#reset").onclick = () => {
+  if (!confirm("Erase everything you've typed on this page?")) return;
+  try { localStorage.removeItem(KEY); } catch(e) {}
+  location.reload();
+};
+
+drawPicks(); drawForms(); drawTools();
+/* ---- Extra features ---- */
+(() => {
+  S.jobs = S.jobs || [];
+  const btn = (text, cls, fn) => { const b = el("button", cls, text); b.type = "button"; b.onclick = fn; return b; };
+  const copy = (text, b) => navigator.clipboard.writeText(text).then(() => flash(b, "Copied"), () => flash(b, "Copy Didn't Work"));
+  const flash = (b, msg) => { const old = b.dataset.label || (b.dataset.label = b.textContent); b.textContent = msg; setTimeout(() => b.textContent = old, 1500); };
+  const download = (name, text) => { const a = el("a"); a.href = URL.createObjectURL(new Blob([text], {type:"text/plain"})); a.download = name; a.click(); URL.revokeObjectURL(a.href); };
+  const val = k => S.text[k] || "";
+
+  /* Category filters */
+  const cards = [...document.querySelectorAll("#pickGrid .pick")];
+  const bar = el("div", "row filters");
+  for (const cat of ["All","Create","Build","Delegate","Remember"]) {
+    const b = btn(cat, "btn alt", () => {
+      cards.forEach((c, i) => c.hidden = cat !== "All" && PICKS[i].use !== cat);
+      bar.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    });
+    b.setAttribute("aria-pressed", cat === "All"); bar.append(b);
+  }
+  $("#pickGrid").before(bar);
+
+  /* Tutorial link and add-to-audit on each card */
+  cards.forEach((c, i) => {
+    const p = PICKS[i];
+    if (/^https:\/\//i.test(p.guide || "")) { const a = el("a", "guide", "Watch My " + p.name + " Tutorial"); a.href = p.guide; a.target = "_blank"; a.rel = "noopener"; c.append(a); }
+    else c.append(el("span", "guide muted", "My Tutorial Link Coming Soon"));
+    c.append(btn("+ Add To My Audit", "btn alt", e => {
+      if (S.tools.some(t => t.name === p.name)) return flash(e.target, "Already In Your Audit");
+      S.tools.push({name:p.name, cost:0, job:p.job, result:"", lane:"prove"});
+      save(); drawTools(); drawJobs(); flash(e.target, "Added To Prove It");
+    }));
+  });
+
+  /* Drag tools between lanes */
+  const lanes = $("#lanes"), laneIds = Object.keys(LANES);
+  let dragged = null;
+  const arm = () => [...lanes.children].forEach((col, i) => {
+    const list = S.tools.filter(t => t.lane === laneIds[i]);
+    col.querySelectorAll(".tool").forEach((card, n) => { card.draggable = true; card.ondragstart = e => { dragged = list[n]; e.dataTransfer.setData("text/plain", list[n].name); }; });
+    col.ondragover = e => e.preventDefault();
+    col.ondrop = e => { e.preventDefault(); if (dragged) { dragged.lane = laneIds[i]; dragged = null; save(); drawTools(); } };
+  });
+  new MutationObserver(() => { arm(); drawJobs(); }).observe(lanes, {childList:true});
+
+  /* Jobs with owners */
+  function drawJobs(){
+    const box = $("#jobGrid"); box.textContent = "";
+    S.jobs.forEach((j, i) => {
+      const card = el("div", "card");
+      const a = el("label", null, "Job to finish"), input = el("input"); input.value = j.job; input.oninput = () => { j.job = input.value; save(); }; a.append(input);
+      const b = el("label", null, "Who owns it"), sel = el("select");
+      const owners = [...new Set(["Me", ...S.tools.filter(t => t.lane !== "go").map(t => t.name), j.owner].filter(Boolean))];
+      sel.add(new Option("Pick an owner", ""));
+      owners.forEach(o => sel.add(new Option(o, o, false, o === j.owner)));
+      sel.onchange = () => { j.owner = sel.value; save(); }; b.append(sel);
+      card.append(a, b, btn("Remove", "x", () => { S.jobs.splice(i, 1); save(); drawJobs(); }));
+      box.append(card);
+    });
+  }
+  const quick = el("div", "row filters");
+  for (const name of ["Edit One Reel","Write My Captions","Design A Thumbnail","Plan A Week Of Posts","Draft An Email"])
+    quick.append(btn("+ " + name, "btn alt", () => { S.jobs.push({job:name, owner:""}); save(); drawJobs(); }));
+  $("#jobGrid").before(quick);
+  $("#jobGrid").after(btn("+ Add Another Job", "btn", () => { S.jobs.push({job:"", owner:""}); save(); drawJobs(); }));
+
+  /* Reusable skill prompt */
+  const prompt = () => [
+    "SKILL: " + val("skillName"), "Goal: " + val("task"), "What you need from me: " + val("needs"), "Steps: " + val("steps"),
+    "Keep or avoid: " + val("rules"), "It worked if: " + val("good"), "Ask me before: " + val("ask"), "Saved in: " + val("where")].join("\n");
+  const preview = $("#prompt"), show = () => preview.textContent = prompt();
+  $("#skill").addEventListener("input", show); show();
+  $("#copySkill").onclick = e => copy(prompt(), e.target);
+  $("#saveSkill").onclick = () => download("my-skill.txt", prompt());
+
+  /* January plan */
+  const plan = () => {
+    const names = id => S.tools.filter(t => t.lane === id).map(t => t.name).join(", ") || "none yet";
+    const out = ["MY 2027 AI GLOW-UP", "", "Stay: " + names("stay"), "Go: " + names("go"), "Prove it: " + names("prove"),
+      "", "JOBS", ...S.jobs.map(j => "- " + (j.job || "untitled") + " (" + (j.owner || "no owner") + ")"),
+      "", prompt(), "", "FIRST JANUARY WIN", "I will finish: " + val("win"), "Proof: " + val("proof"), "By: " + val("by"), "Time I can protect: " + val("time"), ""];
+    WEEKS.forEach(([title, ...items], w) => { out.push(title); items.forEach((x, n) => out.push((S.done[w+"-"+n] ? "  [x] " : "  [ ] ") + x)); });
+    return out.join("\n");
+  };
+  $("#export").onclick = () => download("my-2027-ai-glow-up.txt", plan());
+  $("#copyPlan").onclick = e => copy(plan(), e.target);
+  $("#print").onclick = () => { $("#printout").textContent = plan(); window.print(); };
+
+  arm(); drawJobs();
+})();
+/* ---- Step tabs: one section at a time, bar stays put ---- */
+(() => {
+  const links = [...document.querySelectorAll(".steps a")];
+  const ids = links.map(a => a.hash);
+  const head = () => document.querySelector("body>header").offsetHeight;
+  const fit = () => document.documentElement.style.setProperty("--head", head() + "px");
+  function show(n, move){
+    ids.forEach((id, i) => $(id).hidden = i !== n);
+    links.forEach((a, i) => { a.classList.toggle("on", i === n); a.setAttribute("aria-current", i === n ? "step" : "false"); });
+    $("#fill").style.width = (n + 1) * 20 + "%";
+    $("#stepText").textContent = "Step " + (n + 1) + " of 5";
+    if (move) scrollTo({top: $("#stepsTop").getBoundingClientRect().top + scrollY - head()});
+  }
+  document.addEventListener("click", e => {
+    const a = e.target.closest("a[href^=\"#\"]");
+    const n = a ? ids.indexOf(a.getAttribute("href")) : -1;
+    if (n < 0) return;
+    e.preventDefault(); show(n, true);
+  });
+  $("#sample").addEventListener("click", () => { if (S.tools.length) show(0, true); });
+  addEventListener("resize", fit); fit();
+  show(Math.max(0, ids.indexOf(location.hash)), false);
+})();
+</script>
+</body>
+</html>
